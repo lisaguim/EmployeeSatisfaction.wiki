@@ -1,5 +1,3 @@
-### Column Dictionary ### 
-
 Here is the dictionary with column descriptions from datset that was used in the employee satisfaction survey project:
 
 * Age: Employee's age
